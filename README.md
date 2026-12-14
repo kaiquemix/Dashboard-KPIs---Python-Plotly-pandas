@@ -1,4 +1,4 @@
-# Dashboard antigo — Plotly + pandas
+# Dashboard — Plotly + pandas
 
 Versão em **HTML único** do dashboard de KPIs. Tudo (Plotly.js, CSS, fontes Geist e os dois temas) está embutido em `dashboard.html` — abre no navegador sem servidor e sem internet.
 
