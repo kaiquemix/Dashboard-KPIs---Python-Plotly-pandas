@@ -1,0 +1,9 @@
+# Ambiente Python local (back/.venv)
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Variáveis de ambiente
+.env
